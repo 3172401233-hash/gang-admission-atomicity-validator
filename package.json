@@ -1,0 +1,25 @@
+{
+  "name": "gang-admission-atomicity-validator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic validator for atomic gang admission during scheduler rolling upgrades.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-timeout=120000 test/*.test.js",
+    "check": "find src test scripts -name '*.js' -print0 | xargs -0 -n1 node --check",
+    "acceptance": "node scripts/acceptance.js",
+    "acceptance:fast": "node scripts/acceptance.js --quick",
+    "demo": "node src/cli.js demo",
+    "stress": "node scripts/stress.js"
+  },
+  "keywords": [
+    "gang-scheduling",
+    "atomic-admission",
+    "lease-fencing",
+    "chaos-validation"
+  ],
+  "license": "UNLICENSED"
+}
